@@ -94,7 +94,7 @@ Desenvolvedor front-end com experiência em desenvolvimento de interfaces web de
     title="GitHub"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
+    src="https://cdn-icons-png.flaticon.com/128/270/270798.png" 
 />
 <img 
     align="left" 
@@ -128,8 +128,3 @@ Desenvolvedor front-end com experiência em desenvolvimento de interfaces web de
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" 
 />
-
-<br/>
-<br/>
-
-### 🖥️ Portifólio
